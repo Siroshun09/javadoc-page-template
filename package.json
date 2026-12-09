@@ -2,7 +2,7 @@
 	"name": "javadoc-page-template",
 	"version": "0.0.0",
 	"type": "module",
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.26.0",
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc -b && vite build",
@@ -23,9 +23,9 @@
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react-swc": "4.3.3",
-		"globals": "17.14.0",
+		"globals": "17.15.0",
 		"typescript": "7.0.2",
-		"vite": "8.4.0",
-		"wrangler": "4.169.1"
+		"vite": "8.4.1",
+		"wrangler": "4.170.0"
 	}
 }
