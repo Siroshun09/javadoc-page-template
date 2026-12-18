@@ -2,7 +2,7 @@
 	"name": "javadoc-page-template",
 	"version": "0.0.0",
 	"type": "module",
-	"packageManager": "pnpm@12.28.0",
+	"packageManager": "pnpm@12.29.0",
 	"scripts": {
 		"dev": "vite",
 		"build": "tsc -b && vite build",
@@ -19,13 +19,13 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.10",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react-swc": "4.3.3",
 		"globals": "17.15.0",
 		"typescript": "7.0.2",
 		"vite": "8.4.2",
-		"wrangler": "4.172.1"
+		"wrangler": "4.173.1"
 	}
 }
